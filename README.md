@@ -34,7 +34,7 @@ Tradeclaw fixes that by giving the agent a structure:
 
 ## Core judgment
 
-The Tradclaw household repo is the wrong domain for trade.
+The Tradeclaw household repo is the wrong domain for trade.
 But its scaffold pattern is right.
 
 That pattern adapts extremely well to:
