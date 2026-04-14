@@ -1,0 +1,26 @@
+[
+  {
+    "id": "daily-market-radar-example",
+    "enabled": false,
+    "schedule": "0 9 * * 1-5",
+    "timezone": "UTC",
+    "goal": "Scan priority categories and surface only actionable market signals.",
+    "prompt": "Review the trade workspace. Check priority categories, marketplaces, and retailer assortment notes. Return only meaningful changes, emerging opportunities, or reasons to kill weak ideas. If nothing matters, keep it short."
+  },
+  {
+    "id": "weekly-shortlist-review-example",
+    "enabled": false,
+    "schedule": "0 17 * * 5",
+    "timezone": "UTC",
+    "goal": "Force a weekly shortlist review.",
+    "prompt": "Review the active shortlist. Rank opportunities, kill weak ones, and identify the 1-3 items worth deeper work next week."
+  },
+  {
+    "id": "sample-followup-example",
+    "enabled": false,
+    "schedule": "0 11 */2 * *",
+    "timezone": "UTC",
+    "goal": "Catch stalled samples and missing follow-ups.",
+    "prompt": "Review the sample tracker and supplier notes. Surface only samples that are blocked, overdue, or need a user decision."
+  }
+]
